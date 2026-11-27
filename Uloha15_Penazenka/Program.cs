@@ -27,6 +27,10 @@ class Program
 {
     static void Main(string[] args)
     {
+        // Nastaví kódovanie výstupu na UTF-8. Bez neho konzola nevypíše správne
+        // slovenské znaky ako á, č, š, ž, ť, ý.
+        Console.OutputEncoding = System.Text.Encoding.UTF8;
+
         Penazenka penazenka = new Penazenka();
         penazenka.Majitel = "Tomáš";
         penazenka.Zostatok = 20;

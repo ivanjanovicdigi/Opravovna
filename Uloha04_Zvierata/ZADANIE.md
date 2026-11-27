@@ -50,10 +50,10 @@ Skús to najprv sám. Nápoveda a riešenie sú nižšie, schované.
 
 | Riadok | Chyba | Správne |
 |--------|-------|---------|
-| 26 | objekt sa vytvára bez `new` | `Zviera macka = new Zviera();` |
+| 30 | objekt sa vytvára bez `new` | `Zviera macka = new Zviera();` |
 | 7 | funkcia `Nakrm` nie je `public`, `Main` ju nemôže zavolať (Rider podčiarkne všetky štyri volania) | `public void Nakrm()` |
-| 32 | preklep v názve triedy | `Zviera pes = new Zviera();` |
-| 37 | funkcia sa volá bez zátvoriek | `pes.VypisStav();` |
+| 36 | preklep v názve triedy | `Zviera pes = new Zviera();` |
+| 41 | funkcia sa volá bez zátvoriek | `pes.VypisStav();` |
 
 Prečo: nový objekt vzniká vždy cez `new`. Funkcia bez `public` je súkromná (`private`):
 môže ju zavolať iba samotná trieda, nie funkcia `Main`. Názov triedy musí byť všade

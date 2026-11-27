@@ -56,8 +56,8 @@ Try it yourself first. The hints and the solution are below, hidden.
 |------|-------|---------|
 | 10 | the function `Obsah` has no return type | `static int Obsah(int a, int b)` |
 | 6 | the function `Obvod` calculates the result but does not return it (Rider reports line 4) | after line 6 add `return vysledok;` |
-| 19 | the function `Obvod` has two parameters, the call gives only one value | `int obvod = Obvod(a, b);` |
-| 22 | the variables `a` and `b` do not exist in the function `Main` | at the start of `Main` add `int a = 5;` and `int b = 3;` |
+| 23 | the function `Obvod` has two parameters, the call gives only one value | `int obvod = Obvod(a, b);` |
+| 26 | the variables `a` and `b` do not exist in the function `Main` | at the start of `Main` add `int a = 5;` and `int b = 3;` |
 
 The function `Main` after the fix:
 

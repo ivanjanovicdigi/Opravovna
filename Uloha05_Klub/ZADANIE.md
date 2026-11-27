@@ -52,10 +52,10 @@ Skús to najprv sám. Nápoveda a riešenie sú nižšie, schované.
 
 | Riadok | Chyba | Správne |
 |--------|-------|---------|
-| 17 | bodkočiarka za `if (...)` podmienku ukončí, `else` potom nemá svoj `if` (Rider hlási chybu pri `else`) | `if (vek >= 15)` |
-| 7 | typ `char` je jeden znak v apostrofoch, `"B"` je text | `char skupina = 'B';` |
-| 11 | `=` hodnotu priraďuje, porovnáva sa cez `==` | `if (vek == 18)` |
-| 19, 23, 25 | premenná `sprava` vzniká vo vnútri `{ }` a za nimi už neexistuje | premennú vytvor pred `if`, v oboch vetvách ju iba nastav |
+| 21 | bodkočiarka za `if (...)` podmienku ukončí, `else` potom nemá svoj `if` (Rider hlási chybu pri `else`) | `if (vek >= 15)` |
+| 11 | typ `char` je jeden znak v apostrofoch, `"B"` je text | `char skupina = 'B';` |
+| 15 | `=` hodnotu priraďuje, porovnáva sa cez `==` | `if (vek == 18)` |
+| 23, 27, 29 | premenná `sprava` vzniká vo vnútri `{ }` a za nimi už neexistuje | premennú vytvor pred `if`, v oboch vetvách ju iba nastav |
 
 Časť programu po oprave:
 

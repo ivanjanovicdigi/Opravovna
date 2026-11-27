@@ -52,15 +52,15 @@ Skús to najprv sám. Nápoveda a riešenie sú nižšie, schované.
 
 | Riadok | Chyba | Správne |
 |--------|-------|---------|
-| 6 | text `"3"` sa ukladá do premennej typu `int` | `int pocetListkov = 3;` |
-| 8 | text `"ano"` sa ukladá do premennej typu `bool` | `bool maStudentskuZlavu = true;` |
-| 11 | desatinný výsledok sa ukladá do premennej typu `int` | `double spolu = pocetListkov * cenaListka;` |
+| 10 | text `"3"` sa ukladá do premennej typu `int` | `int pocetListkov = 3;` |
+| 12 | text `"ano"` sa ukladá do premennej typu `bool` | `bool maStudentskuZlavu = true;` |
+| 15 | desatinný výsledok sa ukladá do premennej typu `int` | `double spolu = pocetListkov * cenaListka;` |
 
 Prečo: typ premennej určuje, aké hodnoty sa do nej zmestia. Čokoľvek v úvodzovkách
 je text (`string`), aj `"3"`. Premenná `bool` má iba hodnoty `true` a `false`.
 Do `int` sa zmestí iba celé číslo.
 
-Ak by si na riadku 11 použil `(int)`, program sa spustí, ale desatinná časť sa stratí:
+Ak by si na riadku 15 použil `(int)`, program sa spustí, ale desatinná časť sa stratí:
 vypíše `Zaplatíš: 20 €`. Preto je správne zmeniť typ premennej na `double`.
 
 </details>

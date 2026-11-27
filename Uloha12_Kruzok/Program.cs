@@ -48,6 +48,10 @@ class Program
 {
     static void Main(string[] args)
     {
+        // Nastaví kódovanie výstupu na UTF-8. Bez neho konzola nevypíše správne
+        // slovenské znaky ako á, č, š, ž, ť, ý.
+        Console.OutputEncoding = System.Text.Encoding.UTF8;
+
         Kruzok kruzok = new Kruzok();
         kruzok.Nazov = "Robotika";
         kruzok.Pridaj("Ema", 16);

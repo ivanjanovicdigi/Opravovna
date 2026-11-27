@@ -88,6 +88,10 @@ class Program
 
     static void Main(string[] args)
     {
+        // Nastaví kódovanie výstupu na UTF-8. Bez neho konzola nevypíše správne
+        // slovenské znaky ako á, č, š, ž, ť, ý.
+        Console.OutputEncoding = System.Text.Encoding.UTF8;
+
         Kosik kosik = new Kosik();
         kosik.Pridaj("pizza", 8, 1);
         kosik.Pridaj("kofola", 2, 3);

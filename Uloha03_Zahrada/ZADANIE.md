@@ -53,8 +53,8 @@ Skús to najprv sám. Nápoveda a riešenie sú nižšie, schované.
 |--------|-------|---------|
 | 10 | funkcia `Obsah` nemá návratový typ | `static int Obsah(int a, int b)` |
 | 6 | funkcia `Obvod` vypočíta výsledok, ale nevráti ho (Rider hlási riadok 4) | za riadok 6 pridaj `return vysledok;` |
-| 19 | funkcia `Obvod` má dva parametre, volanie dáva iba jednu hodnotu | `int obvod = Obvod(a, b);` |
-| 22 | premenné `a` a `b` vo funkcii `Main` neexistujú | na začiatok funkcie `Main` pridaj `int a = 5;` a `int b = 3;` |
+| 23 | funkcia `Obvod` má dva parametre, volanie dáva iba jednu hodnotu | `int obvod = Obvod(a, b);` |
+| 26 | premenné `a` a `b` vo funkcii `Main` neexistujú | na začiatok funkcie `Main` pridaj `int a = 5;` a `int b = 3;` |
 
 Funkcia `Main` po oprave:
 

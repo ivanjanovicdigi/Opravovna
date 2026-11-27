@@ -54,10 +54,10 @@ Try it yourself first. The hints and the solution are below, hidden.
 
 | Line | Error | Correct |
 |------|-------|---------|
-| 5 | missing `;` at the end of the statement | `string meno = "Lucia";` |
-| 8 | `Writeline` with a lowercase `l` does not exist | `Console.WriteLine("Ahoj, " + meno + "!");` |
-| 10 | missing closing bracket `)` | `Console.WriteLine("O rok budeš mať " + (vek + 1) + " rokov.");` |
-| 11 | variable `Meno` does not exist, it is called `meno` | `Console.WriteLine("Pekný deň, " + meno + "!");` |
+| 9 | missing `;` at the end of the statement | `string meno = "Lucia";` |
+| 12 | `Writeline` with a lowercase `l` does not exist | `Console.WriteLine("Ahoj, " + meno + "!");` |
+| 14 | missing closing bracket `)` | `Console.WriteLine("O rok budeš mať " + (vek + 1) + " rokov.");` |
+| 15 | variable `Meno` does not exist, it is called `meno` | `Console.WriteLine("Pekný deň, " + meno + "!");` |
 
 Why: every statement in C# ends with a semicolon, and every bracket must be closed.
 C# is case-sensitive in the names of functions and variables: `WriteLine` and

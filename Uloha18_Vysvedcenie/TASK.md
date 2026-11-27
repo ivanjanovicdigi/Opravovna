@@ -75,7 +75,7 @@ Try it yourself first. The hints and the solution are below, hidden.
 <details>
 <summary>Open only after your own attempt</summary>
 
-The copying mistake: in the block of the third student (line 84) the 5 is searched for in
+The copying mistake: in the block of the third student (line 88) the 5 is searched for in
 `znamky2` instead of `znamky3`, so Cyril came out as `prospel`.
 
 The whole program after the rewrite:
@@ -130,6 +130,10 @@ class Program
 
     static void Main(string[] args)
     {
+        // Nastaví kódovanie výstupu na UTF-8. Bez neho konzola nevypíše správne
+        // slovenské znaky ako á, č, š, ž, ť, ý.
+        Console.OutputEncoding = System.Text.Encoding.UTF8;
+
         int[] znamkyAdam = { 1, 2, 1, 1 };
         int[] znamkyBea = { 2, 3, 3, 2 };
         int[] znamkyCyril = { 4, 3, 5, 4 };
