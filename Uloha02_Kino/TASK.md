@@ -53,15 +53,15 @@ Try it yourself first. The hints and the solution are below, hidden.
 
 | Line | Error | Correct |
 |------|-------|---------|
-| 8 | the text `"3"` is stored in a variable of type `int` | `int pocetListkov = 3;` |
-| 10 | the text `"ano"` is stored in a variable of type `bool` | `bool maStudentskuZlavu = true;` |
-| 13 | a decimal result is stored in a variable of type `int` | `double spolu = pocetListkov * cenaListka;` |
+| 6 | the text `"3"` is stored in a variable of type `int` | `int pocetListkov = 3;` |
+| 8 | the text `"ano"` is stored in a variable of type `bool` | `bool maStudentskuZlavu = true;` |
+| 11 | a decimal result is stored in a variable of type `int` | `double spolu = pocetListkov * cenaListka;` |
 
 Why: the type of a variable decides which values fit into it. Anything inside
 quotation marks is text (`string`), even `"3"`. A `bool` variable can only be `true`
 or `false`. An `int` holds only whole numbers.
 
-If you used `(int)` on line 13, the program would run, but the decimal part would be
+If you used `(int)` on line 11, the program would run, but the decimal part would be
 lost: it would print `Zaplatíš: 20 €`. That is why the correct fix is to change the type
 of the variable to `double`.
 

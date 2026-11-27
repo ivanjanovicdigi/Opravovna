@@ -62,8 +62,6 @@ class Program
 
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         int[] januar = { -3, -7, -1, -5, -9, -2, -4 };
         int[] april = { 4, 9, -2, 12, 15, 7, 10 };
 

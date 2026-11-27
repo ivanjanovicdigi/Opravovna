@@ -72,7 +72,7 @@ Skús to najprv sám. Nápoveda a riešenie sú nižšie, schované.
 <details>
 <summary>Otvor až po vlastnom pokuse</summary>
 
-Chyba z kopírovania: v bloku tretieho žiaka (riadok 86) sa päťka hľadá v `znamky2`
+Chyba z kopírovania: v bloku tretieho žiaka (riadok 84) sa päťka hľadá v `znamky2`
 namiesto `znamky3`, preto Cyril vyšiel „prospel“.
 
 Celý program po prepise:
@@ -127,8 +127,6 @@ class Program
 
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         int[] znamkyAdam = { 1, 2, 1, 1 };
         int[] znamkyBea = { 2, 3, 3, 2 };
         int[] znamkyCyril = { 4, 3, 5, 4 };

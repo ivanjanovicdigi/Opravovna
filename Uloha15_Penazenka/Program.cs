@@ -27,8 +27,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         Penazenka penazenka = new Penazenka();
         penazenka.Majitel = "Tomáš";
         penazenka.Zostatok = 20;

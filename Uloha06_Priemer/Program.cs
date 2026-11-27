@@ -31,8 +31,6 @@ class Program
 
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         int[] matematika = { 1, 2, 2, 3, 1, 2 };
         int[] fyzika = { 2, 2, 1, 1 };
         int[] chemia = { 3, 4, 2 };

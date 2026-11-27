@@ -53,10 +53,10 @@ Try it yourself first. The hints and the solution are below, hidden.
 
 | Line | Error | Correct |
 |------|-------|---------|
-| 19 | a semicolon after `if (...)` ends the condition, so `else` has no `if` (Rider reports the error at `else`) | `if (vek >= 15)` |
-| 9 | the type `char` is one character in single quotes, `"B"` is text | `char skupina = 'B';` |
-| 13 | `=` assigns a value, comparing uses `==` | `if (vek == 18)` |
-| 21, 25, 27 | the variable `sprava` is created inside `{ }` and does not exist after them | create the variable before `if`, only set it in both branches |
+| 17 | a semicolon after `if (...)` ends the condition, so `else` has no `if` (Rider reports the error at `else`) | `if (vek >= 15)` |
+| 7 | the type `char` is one character in single quotes, `"B"` is text | `char skupina = 'B';` |
+| 11 | `=` assigns a value, comparing uses `==` | `if (vek == 18)` |
+| 19, 23, 25 | the variable `sprava` is created inside `{ }` and does not exist after them | create the variable before `if`, only set it in both branches |
 
 This part of the program after the fix:
 

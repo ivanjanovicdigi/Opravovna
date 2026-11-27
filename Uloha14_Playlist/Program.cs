@@ -65,8 +65,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         Playlist playlist = new Playlist();
         playlist.Nazov = "Na cestu";
         playlist.Pridaj("Svetlá mesta", "Nočná zmena", 215);

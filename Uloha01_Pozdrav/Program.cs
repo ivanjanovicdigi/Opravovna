@@ -2,8 +2,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         string meno = "Lucia"
         int vek = 17;
 

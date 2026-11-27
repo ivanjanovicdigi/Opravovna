@@ -2,8 +2,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         string film = "Duna";
         int pocetListkov = "3";
         double cenaListka = 7.5;

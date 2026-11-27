@@ -2,8 +2,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         string meno1 = "Adam";
         int[] znamky1 = { 1, 2, 1, 1 };
         string meno2 = "Bea";

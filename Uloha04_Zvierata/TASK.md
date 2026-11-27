@@ -51,10 +51,10 @@ Try it yourself first. The hints and the solution are below, hidden.
 
 | Line | Error | Correct |
 |------|-------|---------|
-| 28 | the object is created without `new` | `Zviera macka = new Zviera();` |
+| 26 | the object is created without `new` | `Zviera macka = new Zviera();` |
 | 7 | the function `Nakrm` is not `public`, so `Main` cannot call it (Rider underlines all four calls) | `public void Nakrm()` |
-| 34 | typo in the name of the class | `Zviera pes = new Zviera();` |
-| 39 | the function is called without brackets | `pes.VypisStav();` |
+| 32 | typo in the name of the class | `Zviera pes = new Zviera();` |
+| 37 | the function is called without brackets | `pes.VypisStav();` |
 
 Why: a new object is always created with `new`. A function without `public` is private:
 only the class itself can call it, not the function `Main`. The name of a class must be

@@ -88,8 +88,6 @@ class Program
 
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         Kosik kosik = new Kosik();
         kosik.Pridaj("pizza", 8, 1);
         kosik.Pridaj("kofola", 2, 3);

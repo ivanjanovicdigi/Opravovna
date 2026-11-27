@@ -14,8 +14,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         // Pravidlá hry: životy nikdy neklesnú pod 0 a nikdy nestúpnu nad maximum.
 
         Hrdina hrdina = new Hrdina();

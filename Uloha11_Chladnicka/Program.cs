@@ -51,8 +51,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         Chladnicka chladnicka = new Chladnicka();
         chladnicka.Pridaj("mlieko", 2);
         chladnicka.Pridaj("jogurt", -1);

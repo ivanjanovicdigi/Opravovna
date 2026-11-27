@@ -31,8 +31,6 @@ class Program
 
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         VypisPlan("Slúchadlá", 100, 20);
         VypisPlan("Bicykel", 300, 0);
         VypisPlan("Mobil", 450, 40);

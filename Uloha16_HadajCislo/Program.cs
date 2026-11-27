@@ -20,8 +20,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         Hra hra = new Hra();
         hra.TajneCislo = 37;
 

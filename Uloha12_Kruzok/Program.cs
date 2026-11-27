@@ -48,8 +48,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         Kruzok kruzok = new Kruzok();
         kruzok.Nazov = "Robotika";
         kruzok.Pridaj("Ema", 16);

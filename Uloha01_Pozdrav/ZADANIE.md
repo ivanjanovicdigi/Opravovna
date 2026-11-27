@@ -52,10 +52,10 @@ Skús to najprv sám. Nápoveda a riešenie sú nižšie, schované.
 
 | Riadok | Chyba | Správne |
 |--------|-------|---------|
-| 7 | chýba `;` na konci príkazu | `string meno = "Lucia";` |
-| 10 | `Writeline` s malým `l` neexistuje | `Console.WriteLine("Ahoj, " + meno + "!");` |
-| 12 | chýba zatvorená zátvorka `)` | `Console.WriteLine("O rok budeš mať " + (vek + 1) + " rokov.");` |
-| 13 | premenná `Meno` neexistuje, volá sa `meno` | `Console.WriteLine("Pekný deň, " + meno + "!");` |
+| 5 | chýba `;` na konci príkazu | `string meno = "Lucia";` |
+| 8 | `Writeline` s malým `l` neexistuje | `Console.WriteLine("Ahoj, " + meno + "!");` |
+| 10 | chýba zatvorená zátvorka `)` | `Console.WriteLine("O rok budeš mať " + (vek + 1) + " rokov.");` |
+| 11 | premenná `Meno` neexistuje, volá sa `meno` | `Console.WriteLine("Pekný deň, " + meno + "!");` |
 
 Prečo: každý príkaz v C# končí bodkočiarkou a každá zátvorka musí byť uzavretá.
 C# rozlišuje veľké a malé písmená v názvoch funkcií aj premenných:

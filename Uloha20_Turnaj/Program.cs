@@ -2,8 +2,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         // Tri zoznamy: na rovnakom indexe je vždy ten istý tím.
         List<string> nazvy = new List<string>();
         List<int> body = new List<int>();

@@ -15,8 +15,6 @@ class Program
 
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         // Záhrada má strany 5 m a 3 m.
         int obvod = Obvod(5);
         int obsah = Obsah(5, 3);
