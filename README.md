@@ -94,12 +94,44 @@ Repozitár je dvakrát, s rovnakým obsahom. Použi ten, kde máš účet:
 
 Po každej úlohe urob jeden commit a Push. Učiteľ tak priebežne vidí, ako postupuješ.
 
+## Úloha cez request
+
+Keď to učiteľ zadá, úlohu nepošleš rovno do svojej vetvy, ale cez request
+(GitLab: merge request, GitHub: pull request). Spolužiak z dvojice ho skontroluje
+a zlúči. Dvojica musí byť na tej istej platforme (obaja GitHub alebo obaja GitLab).
+
+Cieľová vetva requestu je **tvoja vetva** (`lambda-meno-priezvisko` alebo
+`ro-meno-priezvisko`), nie vetva `main`. Vetva `main` patrí učiteľovi a je chránená.
+
+1. **Aktualizuj svoju vetvu:** aktívna vetva je tvoja vetva, urob Pull.
+2. **Vetva úlohy:** New Branch → `ulohaNN-meno-priezvisko`, napríklad
+   `uloha01-peter-horvath`. Vznikne z tvojej vetvy.
+3. **Oprava:** oprav a spusti úlohu ako pri každej úlohe (kroky 1 až 3 vyššie).
+4. **Commit a Push** so správou zo zadania. Prvý Push vytvorí vetvu úlohy aj na webe.
+5. **Request na webe:**
+   - GitHub: Pull requests → New pull request. Vľavo (base) zvoľ svoju vetvu,
+     vpravo (compare) vetvu úlohy.
+   - GitLab: Merge requests → New merge request. Source branch je vetva úlohy,
+     target branch tvoja vetva.
+   - Pozor: web predvolene ponúkne cieľovú vetvu `main`. Zmeň ju na svoju vetvu.
+   - Názov: správa zo zadania. Reviewer: spolužiak z dvojice.
+6. **Review (robí spolužiak):** v záložke Files changed (GitHub) alebo Changes (GitLab)
+   napíše aspoň jeden konkrétny komentár k riadku, potom Approve a Merge. Po Merge
+   zmaže vetvu úlohy (GitHub: Delete branch, GitLab: Delete source branch).
+7. **Oprava po komentári:** ak spolužiak niečo nájde, oprav to na tej istej vetve
+   úlohy, Commit a Push. Request sa aktualizuje sám, nový request netreba.
+8. **Po Merge:** Checkout svojej vetvy a Pull. Ďalšia úloha začína krokom 1.
+
+Na GitHube nemôžeš schváliť vlastný pull request. Schvaľuje vždy spolužiak.
+
 ## Pravidlá
 
 - **Odporúčanie:** rieš úlohy bez AI (ChatGPT, Copilot, AI Assistant v Rideri).
   Cieľom je naučiť sa chyby hľadať a opravovať sám. Keď sa zasekneš, otvor najprv
   nápovedu v zadaní, až potom riešenie.
-- Pracuj iba na svojej vetve. Do vetiev spolužiakov nič nepushuj.
+- Pracuj iba na svojej vetve a na vetvách svojich úloh (`ulohaNN-meno-priezvisko`).
+  Do vetiev spolužiakov nič nepushuj. Jediná výnimka: ako reviewer zlúčiš na webe
+  schválený request spolužiaka do jeho vetvy.
 - Do vetvy `main` sa pushnúť nedá. GitHub aj GitLab ju chránia a Push odmietnu.
 - Súbory `ZADANIE.md` a `TASK.md` nemeň. Kde to zadanie hovorí, nemeň ani funkciu `Main`.
 - Kým neopravíš všetky úlohy, Rider bude hlásiť chyby v ostatných projektoch.

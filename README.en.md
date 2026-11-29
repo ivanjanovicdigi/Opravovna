@@ -95,12 +95,46 @@ The repository exists twice, with the same content. Use the one where you have a
 
 Make one commit and Push after every task. That way the teacher sees how you are progressing.
 
+## A task through a request
+
+When the teacher asks for it, you don't send a task straight to your branch, but through
+a request (GitLab: merge request, GitHub: pull request). A classmate from your pair reviews
+and merges it. The pair must be on the same platform (both GitHub or both GitLab).
+
+The target branch of the request is **your branch** (`lambda-name-surname` or
+`ro-name-surname`), not branch `main`. Branch `main` belongs to the teacher and is protected.
+
+1. **Update your branch:** the active branch is your branch; Pull.
+2. **Task branch:** New Branch → `ulohaNN-name-surname` (*úloha* = task), for example
+   `uloha01-peter-horvath`. It starts from your branch.
+3. **Fix:** fix and run the task as for every task (steps 1 to 3 above).
+4. **Commit and Push** with the message from the task sheet. The first Push also creates
+   the task branch on the web.
+5. **Request on the web:**
+   - GitHub: Pull requests → New pull request. On the left (base) choose your branch,
+     on the right (compare) the task branch.
+   - GitLab: Merge requests → New merge request. Source branch is the task branch,
+     target branch is your branch.
+   - Careful: the web suggests target branch `main` by default. Change it to your branch.
+   - Title: the message from the task sheet. Reviewer: the classmate from your pair.
+6. **Review (done by the classmate):** on the Files changed tab (GitHub) or Changes tab
+   (GitLab) they write at least one specific comment on a line, then Approve and Merge.
+   After the Merge they delete the task branch (GitHub: Delete branch, GitLab: Delete
+   source branch).
+7. **Fix after a comment:** if the classmate finds something, fix it on the same task
+   branch, Commit and Push. The request updates by itself; you don't need a new request.
+8. **After the Merge:** Checkout your branch and Pull. The next task starts with step 1.
+
+On GitHub you cannot approve your own pull request. A classmate always approves it.
+
 ## Rules
 
 - **Recommendation:** solve the tasks without AI (ChatGPT, Copilot, AI Assistant in Rider).
   The goal is to learn to find and fix errors yourself. When you are stuck, open the hints
   first, and the solution only after that.
-- Work only on your own branch. Do not push anything to your classmates' branches.
+- Work only on your own branch and on your task branches (`ulohaNN-name-surname`).
+  Do not push anything to your classmates' branches. The only exception: as a reviewer,
+  you merge a classmate's approved request into their branch on the web.
 - You cannot push to branch `main`. GitHub and GitLab both protect it and reject the Push.
 - Do not change the files `ZADANIE.md` and `TASK.md`. Where the task says so, do not change
   the function `Main` either.
